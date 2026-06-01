@@ -1,0 +1,227 @@
+id,question,expected_source,section,answer_preview,full_answer,expected_keywords,found_keywords,score,status
+1,How many hours is a teacher required to teach per day?,magna_carta,SEC. 13,"According to Section 13 of the Magna Carta, any teacher engaged in actual classroom instruction shall not be required to render more than six hours of actual classroom teaching per day. However, where the exigencies of the service so require, any teacher may be required to render more hours but not ","According to Section 13 of the Magna Carta, any teacher engaged in actual classroom instruction shall not be required to render more than six hours of actual classroom teaching per day. However, where the exigencies of the service so require, any teacher may be required to render more hours but not exceeding eight hours of actual classroom teaching a day upon payment of additional compensation at the rate specified.
+
+In addition, Section 14 of the Magna Carta states that if a teacher is required to work beyond their normal duties (i.e., exceed six hours of actual classroom teaching), they shall be paid an additional compensation of at least twenty-five percent of their regular remuneration.","six, 6, classroom, teaching","six, classroom, teaching",0.75,PASS
+2,What are the four career stages of teachers in the Philippines?,ppst,Career Stages,"The four career stages of teachers in the Philippines, as defined by the Philippine Professional Standards for Teachers (PPST), are:
+
+1. **Career Stage 1 - Beginning Teachers**: They have gained qualifications for entry into teaching, possess a strong understanding of content knowledge and pedagogy,","The four career stages of teachers in the Philippines, as defined by the Philippine Professional Standards for Teachers (PPST), are:
+
+1. **Career Stage 1 - Beginning Teachers**: They have gained qualifications for entry into teaching, possess a strong understanding of content knowledge and pedagogy, and manage learning programs.
+2. **Career Stage 2 - Proficient Teachers**: Professionally independent in applying skills vital to teaching and learning, provide focused teaching programs, and actively engage in collaborative learning.
+3. **Career Stage 3 - Highly Proficient Teachers**: Consistently display high level of performance, manifest an in-depth understanding of the teaching and learning process, and provide support and mentoring to colleagues.
+4. **Career Stage 4 - Distinguished Teachers**: Embody the highest standard for teaching grounded in global best practices, exhibit exceptional capacity to improve their own teaching and others, are recognized as leaders in education, and create lifelong impact in the lives of colleagues and students.
+
+Note that these career stages are mentioned across multiple context sections, but the descriptions provided above combine all relevant information from each section.","beginning, proficient, highly proficient, distinguished","beginning, proficient, highly proficient, distinguished",1.0,PASS
+3,What are the rights of a teacher during disciplinary proceedings?,magna_carta,SEC. 8,"Based on the provided context from official Philippine education documents (Magna Carta), here are the rights of a teacher during disciplinary proceedings:
+
+1. The right to be informed, in writing, of the charges (SEC. 8, b).
+2. The right to full access to the evidence in the case (SEC. 8, c).
+3. Th","Based on the provided context from official Philippine education documents (Magna Carta), here are the rights of a teacher during disciplinary proceedings:
+
+1. The right to be informed, in writing, of the charges (SEC. 8, b).
+2. The right to full access to the evidence in the case (SEC. 8, c).
+3. The right to defend himself and to be defended by a representative of his choice without previous authorization (SEC. 8, c).
+4. The right to appeal to clearly designated authorities (SEC. 9).
+
+Additionally, the teacher has the right to equitable safeguards at each stage of any disciplinary procedure (SEC. 8) and no publicity shall be given to any disciplinary action being taken against a teacher during the pendency of his case (SEC. 9).","informed, charges, evidence, defend, appeal","informed, charges, evidence, defend, appeal",1.0,PASS
+4,What are the 7 domains of the PPST?,ppst,Domains,"According to the provided context, the 7 Domains of the Philippine Professional Standards for Teachers (PPST) are:
+
+1. Domain 1: Content Knowledge and Pedagogy
+2. Domain 2: Learning Environment
+3. Domain 3: Diversity of Learners
+4. Domain 4: Curriculum and Planning
+5. Domain 5: Assessment and Report","According to the provided context, the 7 Domains of the Philippine Professional Standards for Teachers (PPST) are:
+
+1. Domain 1: Content Knowledge and Pedagogy
+2. Domain 2: Learning Environment
+3. Domain 3: Diversity of Learners
+4. Domain 4: Curriculum and Planning
+5. Domain 5: Assessment and Reporting
+6. Domain 7: Personal Growth and Professional Development
+
+Note that Domain 6 is missing from the context provided, but it is mentioned in the introductory text as one of the 7 domains collectively comprising 37 strands.","content knowledge, learning environment, diversity, curriculum, assessment, community, personal growth","content knowledge, learning environment, diversity, curriculum, assessment, personal growth",0.86,PASS
+5,What is the study leave policy for teachers?,magna_carta,SEC. 24,"According to the provided context, the study leave policy for teachers is as follows:
+
+1. Teachers shall be entitled to study leave not exceeding one school year after seven years of service (SEC. 24).
+2. Such leave shall be granted in accordance with a schedule set by the Department of Education.
+3","According to the provided context, the study leave policy for teachers is as follows:
+
+1. Teachers shall be entitled to study leave not exceeding one school year after seven years of service (SEC. 24).
+2. Such leave shall be granted in accordance with a schedule set by the Department of Education.
+3. During the period of such leave, teachers shall be entitled to at least sixty per cent of their monthly salary.
+4. However, no compensation shall be due to the teacher after the first year of such leave (Provided).
+5. Study leave of more than one year may be permitted by the Secretary of Education but without compensation.
+6. The study leave period shall be counted for seniority and pension purposes in all cases.
+
+Additionally, teachers are allowed to accumulate only one year of study leave, unless they need an additional semester to finish their thesis for a graduate study in education or allied courses (Provided).","seven, 7, one school year, sixty, 60","seven, one school year, sixty",0.6,PASS
+6,Can a teacher be transferred without consent?,magna_carta,SEC. 6,"Based on the provided context from the Magna Carta, a teacher can be transferred without their consent only in the following circumstances:
+
+1. When the exigencies of the service require it (Section 6, Source: Magna Carta).
+2. If the teacher is appointed on a provisional status for lack of necessary","Based on the provided context from the Magna Carta, a teacher can be transferred without their consent only in the following circumstances:
+
+1. When the exigencies of the service require it (Section 6, Source: Magna Carta).
+2. If the teacher is appointed on a provisional status for lack of necessary civil service eligibility and has rendered at least ten years of continuous, efficient, and faithful service in their position (Section 3, Source: Magna Carta).
+
+In these cases, the transfer can be effected by the school superintendent after notifying the teacher concerned of the transfer and reason or reasons therefor. The teacher may appeal the transfer to the Director of Public Schools or the Director of Vocational Education.
+
+However, no transfers shall be made three months before any local or national election (Section 6, Source: Magna Carta).","consent, transfer, notify, appeal","consent, transfer, notify, appeal",1.0,PASS
+7,What is the salary increase upon retirement for teachers?,magna_carta,SEC. 26,"According to SEC. 26 of the Magna Carta:
+
+""The salary increase upon retirement shall be one range salary raise."" 
+
+This is also summarized in the Key Benefits and Rights Summary as:
+
+""Salary increase upon retirement: One range salary raise upon retirement (SEC. 26)""","According to SEC. 26 of the Magna Carta:
+
+""The salary increase upon retirement shall be one range salary raise."" 
+
+This is also summarized in the Key Benefits and Rights Summary as:
+
+""Salary increase upon retirement: One range salary raise upon retirement (SEC. 26)""","one range, salary, retirement, lump sum","one range, salary, retirement",0.75,PASS
+8,What is academic freedom for teachers?,magna_carta,SEC. 12,"According to Section 12 of the Magna Carta for Public School Teachers, teachers shall enjoy academic freedom in the discharge of their professional duties, particularly with regard to teaching and classroom methods. This means that teachers have the right to:
+
+* Enjoy academic freedom in the dischar","According to Section 12 of the Magna Carta for Public School Teachers, teachers shall enjoy academic freedom in the discharge of their professional duties, particularly with regard to teaching and classroom methods. This means that teachers have the right to:
+
+* Enjoy academic freedom in the discharge of their professional duties
+* Particularly with regard to teaching and classroom methods
+
+Note that this is a single benefit mentioned across multiple context sections (Magna Carta), and I did not find any additional information regarding academic freedom for teachers in the other provided documents.","academic freedom, teaching, classroom, professional","academic freedom, teaching, classroom, professional",1.0,PASS
+9,What are the strands under Domain 1 of the PPST?,ppst,Domain 1,"According to the provided context, the strands under Domain 1, Content Knowledge and Pedagogy, are:
+
+1. Content knowledge and its application within and across curriculum areas
+2. Research-based knowledge and principles of teaching and learning
+3. Positive use of ICT
+4. Strategies for promoting lite","According to the provided context, the strands under Domain 1, Content Knowledge and Pedagogy, are:
+
+1. Content knowledge and its application within and across curriculum areas
+2. Research-based knowledge and principles of teaching and learning
+3. Positive use of ICT
+4. Strategies for promoting literacy and numeracy","content knowledge, research, ict, literacy, numeracy, mother tongue, communication","content knowledge, research, ict, literacy, numeracy",0.71,PASS
+10,What additional compensation is a teacher entitled to for extra work?,magna_carta,SEC. 14,"According to Section 14 of the Magna Carta, a teacher is entitled to additional compensation as follows:
+
+* At least twenty-five percent of their regular remuneration for extra work performed in excess of six hours of actual classroom teaching a day.
+* At least twenty-five percent of their regular r","According to Section 14 of the Magna Carta, a teacher is entitled to additional compensation as follows:
+
+* At least twenty-five percent of their regular remuneration for extra work performed in excess of six hours of actual classroom teaching a day.
+* At least twenty-five percent of their regular remuneration for co-curricular and out-of-school activities.
+* For other teachers or school officials not engaged in actual classroom instruction, any work performed in excess of eight hours a day shall be paid an additional compensation of at least twenty-five percent of their regular remuneration.
+
+Note that these provisions are specific to the Magna Carta and may have been superseded by more recent laws or regulations.","twenty-five, 25, percent, additional compensation","twenty-five, percent, additional compensation",0.75,PASS
+11,What is a Beginning Teacher according to the PPST?,ppst,Career Stage 1,"According to the Philippine Professional Standards for Teachers (PPST), a Beginning Teacher is described as follows:
+
+A Beginning Teacher has gained the qualifications recognized for entry into the teaching profession. They have a strong understanding of the subjects/areas in which they are trained ","According to the Philippine Professional Standards for Teachers (PPST), a Beginning Teacher is described as follows:
+
+A Beginning Teacher has gained the qualifications recognized for entry into the teaching profession. They have a strong understanding of the subjects/areas in which they are trained in terms of content knowledge and pedagogy. They possess the requisite knowledge, skills and values that support the teaching and learning process.
+
+They manage learning programs and have strategies that promote learning based on the learning needs of their students. 
+
+(Note: This answer combines information from multiple context sections to provide a complete description of a Beginning Teacher according to the PPST.)","career stage 1, beginning, qualifications, entry, colleagues","beginning, qualifications, entry",0.6,PASS
+12,What is a Distinguished Teacher according to the PPST?,ppst,Career Stage 4,"A Distinguished Teacher, according to the Philippine Professional Standards for Teachers (PPST), is defined as follows:
+
+They embody the highest standard for teaching grounded in global best practices. They exhibit exceptional capacity to improve their own teaching practice and that of others. They ","A Distinguished Teacher, according to the Philippine Professional Standards for Teachers (PPST), is defined as follows:
+
+They embody the highest standard for teaching grounded in global best practices. They exhibit exceptional capacity to improve their own teaching practice and that of others. They are recognized as leaders in education, contributors to the profession and initiators of new ideas.
+
+Specifically, Distinguished Teachers have reached Career Stage 4 and consistently display a high level of performance in their teaching practice, manifesting an in-depth understanding of the subject matter, pedagogy, and learners. They continually seek to develop their professional knowledge and practice by reflecting on their own needs, and those of their colleagues and students.
+
+Their characteristics include:
+
+* Exceptional capacity to improve their own teaching practice and that of others
+* Recognized as leaders in education, contributors to the profession, and initiators of new ideas
+* Embodying the highest standard for teaching grounded in global best practices.","career stage 4, distinguished, highest, leaders, global","career stage 4, distinguished, highest, leaders, global",1.0,PASS
+13,What are the strands under Domain 7 of the PPST?,ppst,Domain 7,"According to the provided context, the strands under Domain 7: Personal Growth and Professional Development are:
+
+1. Philosophy of teaching (7.1)
+2. Dignity of teaching as a profession (7.2)
+3. Professional links with colleagues (7.3)
+4. Professional reflection and learning to improve practice (7.4)","According to the provided context, the strands under Domain 7: Personal Growth and Professional Development are:
+
+1. Philosophy of teaching (7.1)
+2. Dignity of teaching as a profession (7.2)
+3. Professional links with colleagues (7.3)
+4. Professional reflection and learning to improve practice (7.4)
+5. Professional development goals (7.5)","philosophy, dignity, professional links, reflection, development goals","philosophy, dignity, professional links, reflection, development goals",1.0,PASS
+14,What medical benefits are teachers entitled to under the Magna Carta?,magna_carta,SEC. 22,"Based on the provided context from the Magna Carta documents, teachers are entitled to the following medical benefits:
+
+* Free compulsory medical exam before teaching and at least once a year (SEC. 22)
+* Free medical treatment and/or hospitalization if required by their medical examination (SEC. 22)","Based on the provided context from the Magna Carta documents, teachers are entitled to the following medical benefits:
+
+* Free compulsory medical exam before teaching and at least once a year (SEC. 22)
+* Free medical treatment and/or hospitalization if required by their medical examination (SEC. 22)
+* In regions with scarcity of medical facilities, they may obtain necessary medical care elsewhere and be reimbursed for their traveling expenses (SEC. 23)
+
+Note that Section 23 refers to the protection against employment injuries, but since the question is specifically about medical benefits, I have not included that part in the answer.
+
+Also, please note that Section 22 mentions ""not less than once a year"", which implies that there may be situations where medical examination may be required more frequently. However, this specific detail is not explicitly stated as an entitlement under the Magna Carta.","medical examination, free, hospitalization, treatment","medical examination, free, hospitalization, treatment",1.0,PASS
+15,Can teachers form or join organizations?,magna_carta,SEC. 27,"According to the Magna Carta of Public Elementary and High School Teachers (Sec. 28), teachers have the right to exercise their rights without interference or coercion. Specifically, it states that:
+
+* They can establish organizations of their choosing (without previous authorization) [Source: Magna","According to the Magna Carta of Public Elementary and High School Teachers (Sec. 28), teachers have the right to exercise their rights without interference or coercion. Specifically, it states that:
+
+* They can establish organizations of their choosing (without previous authorization) [Source: Magna Carta]
+* It shall be unlawful for any person to commit acts of discrimination against teachers in exercising these rights
+
+In addition, the Professional Standards for Teachers (PPST) highlights the importance of collaboration and partnerships. While it doesn't explicitly state that teachers can form or join organizations, it mentions that they:
+
+* Provide focused teaching programs that meet curriculum and assessment requirements [Source: PPST]
+* Display skills in planning, implementing and managing learning programs
+* Actively engage in collaborative learning with the professional community and other stakeholders for mutual growth and advancement
+* Identify and respond to opportunities that link teaching and learning in the classroom to the experiences, interests and aspirations of the wider school community and other key stakeholders
+
+However, it's worth noting that the PPST focuses on the competencies and skills expected of teachers rather than their organizational affiliations.
+
+In summary, while the PPST does not explicitly state that teachers can form or join organizations, the Magna Carta guarantees their right to do so without interference or coercion.","organization, join, freely, establish, right","organization, join, establish, right",0.8,PASS
+16,What is the special hardship allowance for teachers?,magna_carta,SEC. 19,"The special hardship allowance for teachers is at least 25% of their monthly salary. This is stated in two separate sections:
+
+* ""SEC. 19. Special Hardship Allowances.—In areas in which teachers are exposed to hardship such as difficulty commuting to the place of work or other hazards peculiar to th","The special hardship allowance for teachers is at least 25% of their monthly salary. This is stated in two separate sections:
+
+* ""SEC. 19. Special Hardship Allowances.—In areas in which teachers are exposed to hardship such as difficulty commuting to the place of work or other hazards peculiar to the place of employment, as determined by the Secretary of Education, they shall be compensated special hardship allowances equivalent to at least twenty-five per cent of their monthly salary."" (Source: Magna Carta)
+* ""Special hardship allowance: At least 25% of monthly salary for teachers in difficult areas"" (Magna Carta Key Benefits and Rights Summary)","twenty-five, 25, hardship, allowance, monthly salary","twenty-five, 25, hardship, allowance, monthly salary",1.0,PASS
+17,What does Domain 3 of the PPST cover?,ppst,Domain 3,"Domain 3 of the Philippine Professional Standards for Teachers (PPST) covers:
+
+1. Learners' gender, needs, strengths, interests, and experiences
+2. Learners' linguistic, cultural, socio-economic, and religious backgrounds
+3. Learners with disabilities, giftedness, and talents
+4. Learners in difficul","Domain 3 of the Philippine Professional Standards for Teachers (PPST) covers:
+
+1. Learners' gender, needs, strengths, interests, and experiences
+2. Learners' linguistic, cultural, socio-economic, and religious backgrounds
+3. Learners with disabilities, giftedness, and talents
+4. Learners in difficult circumstances
+5. Learners from indigenous groups
+
+These are the 5 strands that make up Domain 3: Diversity of Learners, which emphasizes the central role of teachers in establishing learning environments that are responsive to learner diversity.","diversity, learners, gender, indigenous, disabilities","diversity, learners, gender, indigenous, disabilities",1.0,PASS
+18,What is the probationary period for new teachers?,magna_carta,SEC. 4,"According to Section 4 of the Magna Carta:
+
+* No probationary period preceding regular appointment shall be imposed if the teacher possesses the appropriate civil service eligibility.
+* However, if a person who lacks the appropriate civil service eligibility is appointed on a provisional status due ","According to Section 4 of the Magna Carta:
+
+* No probationary period preceding regular appointment shall be imposed if the teacher possesses the appropriate civil service eligibility.
+* However, if a person who lacks the appropriate civil service eligibility is appointed on a provisional status due to the exigencies of the service, they shall undergo a period of probation for not less than one year from and after the date of their provisional appointment.","probationary, provisional, one year, civil service","probationary, provisional, one year, civil service",1.0,PASS
+19,What does Domain 5 of the PPST cover?,ppst,Domain 5,"According to the provided context from the Philippine Professional Standards for Teachers (PPST), Domain 5 is not explicitly mentioned as one of the domains. However, it is actually mentioned in two separate instances:
+
+* The first mention states that Domain 5, Assessment and Reporting, is composed ","According to the provided context from the Philippine Professional Standards for Teachers (PPST), Domain 5 is not explicitly mentioned as one of the domains. However, it is actually mentioned in two separate instances:
+
+* The first mention states that Domain 5, Assessment and Reporting, is composed of five strands:
+	1. Design, selection, organization and utilization of assessment strategies
+	2. Monitoring and evaluation of learner progress and achievement
+	3. Feedback to improve learning
+	4. Communication of learner needs, progress and achievement to key stakeholders
+	5. Use of assessment data to enhance teaching and learning practices and programs 
+* The second mention lists the six domains of the PPST, but Domain 5 is not mentioned.
+
+Therefore, I can confirm that Domain 5 of the PPST indeed covers Assessment and Reporting, with five specific strands:
+
+1. Design, selection, organization and utilization of assessment strategies
+2. Monitoring and evaluation of learner progress and achievement
+3. Feedback to improve learning
+4. Communication of learner needs, progress and achievement to key stakeholders
+5. Use of assessment data to enhance teaching and learning practices and programs","assessment, reporting, monitoring, feedback, evaluation","assessment, reporting, monitoring, feedback, evaluation",1.0,PASS
+20,What is the minimum educational qualification for elementary school teachers?,magna_carta,SEC. 3,"According to Section 1 of the Magna Carta [Page 2], the minimum educational qualifications for teacher applicants are as follows:
+
+For teachers in the kindergarten and elementary grades, Bachelor's degree in Elementary Education (B.S.E.ED.).
+
+Therefore, the minimum educational qualification for elem","According to Section 1 of the Magna Carta [Page 2], the minimum educational qualifications for teacher applicants are as follows:
+
+For teachers in the kindergarten and elementary grades, Bachelor's degree in Elementary Education (B.S.E.ED.).
+
+Therefore, the minimum educational qualification for elementary school teachers is a Bachelor's degree in Elementary Education (B.S.E.ED.).","bachelor, elementary education, bseed, degree","bachelor, elementary education, degree",0.75,PASS

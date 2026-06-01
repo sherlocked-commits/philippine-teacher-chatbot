@@ -1,0 +1,6 @@
+ venv/
+.streamlit/secrets.toml
+__pycache__/
+*.pyc
+data/vectorstore/
+data/*_raw.txt
